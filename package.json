@@ -24,10 +24,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/qelka/n8n-nodes-qelka.git"
+    "url": "git+https://github.com/qore-games/n8n-nodes-qelka.git"
   },
   "bugs": {
-    "url": "https://github.com/qelka/n8n-nodes-qelka/issues",
+    "url": "https://github.com/qore-games/n8n-nodes-qelka/issues",
     "email": "support@qelka.com"
   },
   "scripts": {
