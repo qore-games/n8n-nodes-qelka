@@ -1,6 +1,6 @@
 {
   "name": "@qelka/n8n-nodes-qelka",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n node for the Qelka API: verify emails, validate phone numbers, analyze IP addresses, check IBAN, VAT, VIN and LEI, look up domains and websites, and screen names against sanctions lists.",
   "license": "MIT",
   "homepage": "https://qelka.com/integrations/n8n",
