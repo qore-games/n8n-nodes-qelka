@@ -1,0 +1,33 @@
+{
+	"node": "@qelka/n8n-nodes-qelka.qelka",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Utility", "Sales", "Marketing & Content"],
+	"alias": [
+		"email verification",
+		"email validation",
+		"phone validation",
+		"phone lookup",
+		"IP geolocation",
+		"IBAN",
+		"VAT",
+		"VIES",
+		"VIN",
+		"LEI",
+		"RDAP",
+		"sanctions screening",
+		"OFAC"
+	],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://qelka.com/docs/authentication"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://qelka.com/docs"
+			}
+		]
+	}
+}

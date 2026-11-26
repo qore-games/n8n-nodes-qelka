@@ -1,0 +1,69 @@
+{
+  "name": "@qelka/n8n-nodes-qelka",
+  "version": "0.1.0",
+  "description": "n8n node for the Qelka API: verify emails, validate phone numbers, analyze IP addresses, check IBAN, VAT, VIN and LEI, look up domains and websites, and screen names against sanctions lists.",
+  "license": "MIT",
+  "homepage": "https://qelka.com/integrations/n8n",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "qelka",
+    "email verification",
+    "phone validation",
+    "ip lookup",
+    "iban",
+    "vat",
+    "vin",
+    "lei",
+    "sanctions"
+  ],
+  "author": {
+    "name": "Qelka",
+    "email": "support@qelka.com",
+    "url": "https://qelka.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qelka/n8n-nodes-qelka.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qelka/n8n-nodes-qelka/issues",
+    "email": "support@qelka.com"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist",
+    "!dist/tsconfig.tsbuildinfo"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/QelkaApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Qelka/Qelka.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "0.58.7",
+    "eslint": "9.32.0",
+    "prettier": "3.6.2",
+    "release-it": "^21.1.0",
+    "typescript": "5.9.2"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
